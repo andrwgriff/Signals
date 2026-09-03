@@ -1,3 +1,5 @@
+%Task 4.1 - Plotting a Fourier Series
+
 fs = 20000; % sampling frequency
 f0 = 50; % fundamental frequency
 T = 1/ f0 ; % period
